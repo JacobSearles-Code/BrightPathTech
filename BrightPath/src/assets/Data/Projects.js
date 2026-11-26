@@ -1,3 +1,6 @@
+import InventoryScreenshot from "../images/FoodManage.png"
+import WebsiteScreenshot from "../images/FoodBankHome.png"
+
 export const ProjectList = [{
     id: 1,
     name: "Food Bank Management",
@@ -5,7 +8,7 @@ export const ProjectList = [{
     description: "A web application designed to help efficiently manage organizational data.",
     details: "Includes functionality to read text from a page and store it within the application.",
     image: "./src/assets/images/FoodManage.png",
-    screenshot: "./src/assets/images/FoodManage.png",
+    screenshot: InventoryScreenshot,
     type: "Web Application"
 }, {
     id: 2,
@@ -14,6 +17,6 @@ export const ProjectList = [{
     description: "A website to display information about Gananoque Food Bank",
     details: "Displays information, social media feed and contact form for the food bank",
     image: "./src/assets/images/FoodManage.png",
-    screenshot: "./src/assets/images/FoodBankHome.png",
+    screenshot: WebsiteScreenshot,
     type: "Web Application"
 }]

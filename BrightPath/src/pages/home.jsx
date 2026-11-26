@@ -1,3 +1,5 @@
+import TempImage from "../assets/images/temp.jpg"
+
 const Home = () => {
     return (<div>
             <div className="mission">
@@ -7,7 +9,7 @@ const Home = () => {
                     recent graduates.</p>
             </div>
             <div className="images">
-                <img className="homeImg" src="./src/assets/images/temp.jpg" alt="Image 1 Placeholder"/>
+                <img className="homeImg" src={TempImage} alt="Image 1 Placeholder"/>
             </div>
             <div className="addInfo">
                 <h2>Why Choose Us?</h2>
