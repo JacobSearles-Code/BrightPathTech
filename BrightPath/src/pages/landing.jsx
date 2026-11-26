@@ -1,10 +1,9 @@
-import { Links, Link } from 'react-router-dom'
+import {Link} from 'react-router-dom'
 
 const Landing = () => {
-    return (
-        <div>
+    return (<div>
             <div className="landingName">
-                <h1>Bright Path Tech</h1>
+                <h1>BrightPath Tech</h1>
             </div>
             <div>
                 <nav className="landingNav">
@@ -13,8 +12,7 @@ const Landing = () => {
                     <Link to="/contact" className="navItem">Contact Us</Link>
                 </nav>
             </div>
-        </div>
-    )
+        </div>)
 }
 
 export default Landing;
